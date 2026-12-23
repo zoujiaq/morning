@@ -364,8 +364,8 @@ nav button{cursor:pointer}
 .likeSpark{position:absolute;pointer-events:none;color:#df9829;width:11px!important;height:11px!important;left:calc(50% - 5px);top:calc(50% - 5px)}
 .mark{position:relative}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
-.navArrow{width:43px;height:43px;display:grid;place-items:center}
-.navArrow .ico{width:38px;height:38px}
+.navArrow{position:relative;width:43px;height:43px;display:grid;place-items:center}
+.navArrow .ico{width:38px;height:38px;pointer-events:none}
 #overlay[aria-busy=true] .box:after{content:"正在同步…";position:absolute;inset:0;display:grid;place-items:center;background:#fffaf0d9;color:#82442b}
 @media(min-width:760px){.wall{grid-template-columns:repeat(auto-fit,104px);width:100%}}
 .navtop .round{display:flex;align-items:center;justify-content:center;position:relative}
